@@ -11,7 +11,7 @@ sudo nmcli device wifi connect <ssid> password "<your_password>"
 # Config static ip address:
 ```shell
 sudo nmcli connection modify <ssid> ipv4.addresses <desired_ip_address>/24
-sudo nmcli connection modify <ssid> ipv4.addresses <gateway_address>
+sudo nmcli connection modify <ssid> ipv4.gateway <gateway_address>
 sudo nmcli connection modify <ssid> ipv4.dns "8.8.8.8"
 sudo nmcli connection modify <ssid> ipv4.method manual
 ```
